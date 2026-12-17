@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 1204
+By severity:
+  ERROR: 185
+  HINT: 894
+  INFO: 125
+By validator:
+  bids-validator-deno: 1078
+  dandi: 126
+By standard:
+  BIDS: 1078
+  DANDI-LAYOUT: 126
