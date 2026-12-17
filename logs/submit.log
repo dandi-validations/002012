@@ -1,0 +1,357 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-17T13:51:40+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-17T13:51:40+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 002012 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002012 --output ./derivatives bash './code/run.sh' '.' '002012' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002012/draft/dandiset.yaml?versionId=Cb0fMAoUgZypmbVz2WZDYT9HjTGO5iw9'"...
+2026-12-17T13:51:40+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002012 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/.bidsignore (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/README (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-001/micr/sub-001_sample-001_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-001/micr/sub-001_sample-001_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-002/micr/sub-002_sample-002_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-002/micr/sub-002_sample-002_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-003/micr/sub-003_sample-003_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-001/micr/sub-001_sample-001_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-003/micr/sub-003_sample-003_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-002/micr/sub-002_sample-002_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-002/micr/sub-002_sample-002_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-003/micr/sub-003_sample-003_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-003/micr/sub-003_sample-003_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-03_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-04_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-005/micr/sub-005_sample-005_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-005/micr/sub-005_sample-005_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-001/micr/sub-001_sample-001_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-006/micr/sub-006_sample-006_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-04_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-006/micr/sub-006_sample-006_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-005/micr/sub-005_sample-005_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-007/micr/sub-007_sample-007_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-005/micr/sub-005_sample-005_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-007/micr/sub-007_sample-007_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-006/micr/sub-006_sample-006_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-008/micr/sub-008_sample-008_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-006/micr/sub-006_sample-006_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-008/micr/sub-008_sample-008_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-007/micr/sub-007_sample-007_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-009/micr/sub-009_sample-009_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-004/micr/sub-004_sample-004_chunk-03_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-009/micr/sub-009_sample-009_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-007/micr/sub-007_sample-007_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-010/micr/sub-010_sample-010_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-008/micr/sub-008_sample-008_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-010/micr/sub-010_sample-010_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-008/micr/sub-008_sample-008_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-011/micr/sub-011_sample-011_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-009/micr/sub-009_sample-009_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-011/micr/sub-011_sample-011_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-010/micr/sub-010_sample-010_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-010/micr/sub-010_sample-010_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-009/micr/sub-009_sample-009_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-03_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-011/micr/sub-011_sample-011_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-04_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-011/micr/sub-011_sample-011_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-013/micr/sub-013_sample-013_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-013/micr/sub-013_sample-013_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-03_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-014/micr/sub-014_sample-014_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-04_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-012/micr/sub-012_sample-012_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-014/micr/sub-014_sample-014_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-015/micr/sub-015_sample-015_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-013/micr/sub-013_sample-013_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-015/micr/sub-015_sample-015_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-013/micr/sub-013_sample-013_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-016/micr/sub-016_sample-016_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-014/micr/sub-014_sample-014_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-016/micr/sub-016_sample-016_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-014/micr/sub-014_sample-014_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-015/micr/sub-015_sample-015_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-016/micr/sub-016_sample-016_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-03_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-016/micr/sub-016_sample-016_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-04_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-015/micr/sub-015_sample-015_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-018/micr/sub-018_sample-018_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-03_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-018/micr/sub-018_sample-018_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-04_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-019/micr/sub-019_sample-019_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-018/micr/sub-018_sample-018_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-019/micr/sub-019_sample-019_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-020/micr/sub-020_sample-020_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-019/micr/sub-019_sample-019_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-018/micr/sub-018_sample-018_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-020/micr/sub-020_sample-020_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-017/micr/sub-017_sample-017_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-019/micr/sub-019_sample-019_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-03_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-020/micr/sub-020_sample-020_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-04_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-020/micr/sub-020_sample-020_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-03_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-03_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-04_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-023/micr/sub-023_sample-023_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-021/micr/sub-021_sample-021_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-023/micr/sub-023_sample-023_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-03_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-024/micr/sub-024_sample-024_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-024/micr/sub-024_sample-024_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-023/micr/sub-023_sample-023_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-025/micr/sub-025_sample-025_chunk-01_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-022/micr/sub-022_sample-022_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-025/micr/sub-025_sample-025_chunk-02_CONF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-023/micr/sub-023_sample-023_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-024/micr/sub-024_sample-024_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-025/micr/sub-025_sample-025_chunk-02_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-024/micr/sub-024_sample-024_chunk-01_CONF.ome.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/002012/sub-025/micr/sub-025_sample-025_chunk-01_CONF.ome.tif (file) [registered URL]
+action summary:
+  fromkey (ok: 125)
+Registered 125 of 125 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002012 (--missing-file-content=stream, -J 8) ===
+2026-12-17 13:51:48,189 [    INFO] Validating 125 files
+2026-12-17 13:51:48,452 [ WARNING] No BIDS reference root provided.
+2026-12-17 13:51:48,453 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-17 13:51:48,504 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-17 13:51:48,505 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-17 13:51:49,751 [    INFO] [1/125] participants.tsv: 1 issue
+2026-12-17 13:51:49,810 [    INFO] [2/125] samples.tsv: OK
+2026-12-17 13:51:49,875 [    INFO] [3/125] participants.json: 1 issue
+2026-12-17 13:51:49,938 [    INFO] [4/125] samples.json: 1 issue
+2026-12-17 13:51:50,000 [    INFO] [5/125] dataset_description.json: 1079 issues
+2026-12-17 13:51:50,066 [    INFO] [6/125] README: OK
+2026-12-17 13:51:50,132 [    INFO] [7/125] .bidsignore: OK
+2026-12-17 13:51:50,200 [    INFO] [8/125] sub-009/micr/sub-009_sample-009_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:50,263 [    INFO] [9/125] sub-009/micr/sub-009_sample-009_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,327 [    INFO] [10/125] sub-009/micr/sub-009_sample-009_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,393 [    INFO] [11/125] sub-009/micr/sub-009_sample-009_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:50,462 [    INFO] [12/125] sub-017/micr/sub-017_sample-017_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:50,525 [    INFO] [13/125] sub-017/micr/sub-017_sample-017_chunk-04_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,590 [    INFO] [14/125] sub-017/micr/sub-017_sample-017_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,656 [    INFO] [15/125] sub-017/micr/sub-017_sample-017_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,724 [    INFO] [16/125] sub-017/micr/sub-017_sample-017_chunk-04_CONF.json: 1 issue
+2026-12-17 13:51:50,789 [    INFO] [17/125] sub-017/micr/sub-017_sample-017_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:50,857 [    INFO] [18/125] sub-017/micr/sub-017_sample-017_chunk-03_CONF.json: 1 issue
+2026-12-17 13:51:50,927 [    INFO] [19/125] sub-017/micr/sub-017_sample-017_chunk-03_CONF.ome.tif: 17 issues
+2026-12-17 13:51:50,994 [    INFO] [20/125] sub-016/micr/sub-016_sample-016_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,063 [    INFO] [21/125] sub-016/micr/sub-016_sample-016_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:51,127 [    INFO] [22/125] sub-016/micr/sub-016_sample-016_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,192 [    INFO] [23/125] sub-016/micr/sub-016_sample-016_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:51,258 [    INFO] [24/125] sub-014/micr/sub-014_sample-014_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,325 [    INFO] [25/125] sub-014/micr/sub-014_sample-014_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:51,394 [    INFO] [26/125] sub-014/micr/sub-014_sample-014_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,460 [    INFO] [27/125] sub-014/micr/sub-014_sample-014_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:51,528 [    INFO] [28/125] sub-010/micr/sub-010_sample-010_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,597 [    INFO] [29/125] sub-010/micr/sub-010_sample-010_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,664 [    INFO] [30/125] sub-010/micr/sub-010_sample-010_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:51,730 [    INFO] [31/125] sub-010/micr/sub-010_sample-010_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:51,797 [    INFO] [32/125] sub-023/micr/sub-023_sample-023_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,863 [    INFO] [33/125] sub-023/micr/sub-023_sample-023_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:51,930 [    INFO] [34/125] sub-023/micr/sub-023_sample-023_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:51,998 [    INFO] [35/125] sub-023/micr/sub-023_sample-023_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:52,067 [    INFO] [36/125] sub-006/micr/sub-006_sample-006_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,131 [    INFO] [37/125] sub-006/micr/sub-006_sample-006_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,196 [    INFO] [38/125] sub-006/micr/sub-006_sample-006_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:52,262 [    INFO] [39/125] sub-006/micr/sub-006_sample-006_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:52,333 [    INFO] [40/125] sub-012/micr/sub-012_sample-012_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:52,398 [    INFO] [41/125] sub-012/micr/sub-012_sample-012_chunk-04_CONF.json: 1 issue
+2026-12-17 13:51:52,466 [    INFO] [42/125] sub-012/micr/sub-012_sample-012_chunk-03_CONF.json: 1 issue
+2026-12-17 13:51:52,537 [    INFO] [43/125] sub-012/micr/sub-012_sample-012_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,599 [    INFO] [44/125] sub-012/micr/sub-012_sample-012_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:52,664 [    INFO] [45/125] sub-012/micr/sub-012_sample-012_chunk-04_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,728 [    INFO] [46/125] sub-012/micr/sub-012_sample-012_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,792 [    INFO] [47/125] sub-012/micr/sub-012_sample-012_chunk-03_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,862 [    INFO] [48/125] sub-003/micr/sub-003_sample-003_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:52,934 [    INFO] [49/125] sub-003/micr/sub-003_sample-003_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,004 [    INFO] [50/125] sub-003/micr/sub-003_sample-003_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:53,069 [    INFO] [51/125] sub-003/micr/sub-003_sample-003_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:53,137 [    INFO] [52/125] sub-019/micr/sub-019_sample-019_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:53,206 [    INFO] [53/125] sub-019/micr/sub-019_sample-019_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,274 [    INFO] [54/125] sub-019/micr/sub-019_sample-019_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:53,341 [    INFO] [55/125] sub-019/micr/sub-019_sample-019_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,415 [    INFO] [56/125] sub-024/micr/sub-024_sample-024_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,480 [    INFO] [57/125] sub-024/micr/sub-024_sample-024_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:53,545 [    INFO] [58/125] sub-024/micr/sub-024_sample-024_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:53,609 [    INFO] [59/125] sub-024/micr/sub-024_sample-024_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,678 [    INFO] [60/125] sub-001/micr/sub-001_sample-001_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,742 [    INFO] [61/125] sub-001/micr/sub-001_sample-001_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:53,809 [    INFO] [62/125] sub-001/micr/sub-001_sample-001_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:53,875 [    INFO] [63/125] sub-001/micr/sub-001_sample-001_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:53,938 [    INFO] [64/125] sub-007/micr/sub-007_sample-007_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:54,006 [    INFO] [65/125] sub-007/micr/sub-007_sample-007_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,072 [    INFO] [66/125] sub-007/micr/sub-007_sample-007_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:54,136 [    INFO] [67/125] sub-007/micr/sub-007_sample-007_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,203 [    INFO] [68/125] sub-011/micr/sub-011_sample-011_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,269 [    INFO] [69/125] sub-011/micr/sub-011_sample-011_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,333 [    INFO] [70/125] sub-011/micr/sub-011_sample-011_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:54,398 [    INFO] [71/125] sub-011/micr/sub-011_sample-011_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:54,462 [    INFO] [72/125] sub-022/micr/sub-022_sample-022_chunk-03_CONF.json: 1 issue
+2026-12-17 13:51:54,532 [    INFO] [73/125] sub-022/micr/sub-022_sample-022_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,597 [    INFO] [74/125] sub-022/micr/sub-022_sample-022_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,667 [    INFO] [75/125] sub-022/micr/sub-022_sample-022_chunk-03_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,732 [    INFO] [76/125] sub-022/micr/sub-022_sample-022_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:54,798 [    INFO] [77/125] sub-022/micr/sub-022_sample-022_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:54,864 [    INFO] [78/125] sub-020/micr/sub-020_sample-020_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:54,936 [    INFO] [79/125] sub-020/micr/sub-020_sample-020_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:55,005 [    INFO] [80/125] sub-020/micr/sub-020_sample-020_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,074 [    INFO] [81/125] sub-020/micr/sub-020_sample-020_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:55,141 [    INFO] [82/125] sub-025/micr/sub-025_sample-025_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,207 [    INFO] [83/125] sub-025/micr/sub-025_sample-025_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,278 [    INFO] [84/125] sub-025/micr/sub-025_sample-025_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:55,349 [    INFO] [85/125] sub-025/micr/sub-025_sample-025_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:55,416 [    INFO] [86/125] sub-004/micr/sub-004_sample-004_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:55,484 [    INFO] [87/125] sub-004/micr/sub-004_sample-004_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,552 [    INFO] [88/125] sub-004/micr/sub-004_sample-004_chunk-03_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,616 [    INFO] [89/125] sub-004/micr/sub-004_sample-004_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:55,682 [    INFO] [90/125] sub-004/micr/sub-004_sample-004_chunk-04_CONF.json: 1 issue
+2026-12-17 13:51:55,748 [    INFO] [91/125] sub-004/micr/sub-004_sample-004_chunk-04_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,816 [    INFO] [92/125] sub-004/micr/sub-004_sample-004_chunk-03_CONF.json: 1 issue
+2026-12-17 13:51:55,880 [    INFO] [93/125] sub-004/micr/sub-004_sample-004_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:55,950 [    INFO] [94/125] sub-005/micr/sub-005_sample-005_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:56,017 [    INFO] [95/125] sub-005/micr/sub-005_sample-005_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,085 [    INFO] [96/125] sub-005/micr/sub-005_sample-005_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,150 [    INFO] [97/125] sub-005/micr/sub-005_sample-005_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:56,216 [    INFO] [98/125] sub-021/micr/sub-021_sample-021_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:56,282 [    INFO] [99/125] sub-021/micr/sub-021_sample-021_chunk-04_CONF.json: 1 issue
+2026-12-17 13:51:56,352 [    INFO] [100/125] sub-021/micr/sub-021_sample-021_chunk-04_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,417 [    INFO] [101/125] sub-021/micr/sub-021_sample-021_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,481 [    INFO] [102/125] sub-021/micr/sub-021_sample-021_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,547 [    INFO] [103/125] sub-021/micr/sub-021_sample-021_chunk-03_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,613 [    INFO] [104/125] sub-021/micr/sub-021_sample-021_chunk-03_CONF.json: 1 issue
+2026-12-17 13:51:56,681 [    INFO] [105/125] sub-021/micr/sub-021_sample-021_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:56,755 [    INFO] [106/125] sub-013/micr/sub-013_sample-013_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:56,821 [    INFO] [107/125] sub-013/micr/sub-013_sample-013_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:56,887 [    INFO] [108/125] sub-013/micr/sub-013_sample-013_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:56,951 [    INFO] [109/125] sub-013/micr/sub-013_sample-013_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,022 [    INFO] [110/125] sub-015/micr/sub-015_sample-015_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,088 [    INFO] [111/125] sub-015/micr/sub-015_sample-015_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,154 [    INFO] [112/125] sub-015/micr/sub-015_sample-015_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:57,218 [    INFO] [113/125] sub-015/micr/sub-015_sample-015_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:57,286 [    INFO] [114/125] sub-002/micr/sub-002_sample-002_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,354 [    INFO] [115/125] sub-002/micr/sub-002_sample-002_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:57,421 [    INFO] [116/125] sub-002/micr/sub-002_sample-002_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,487 [    INFO] [117/125] sub-002/micr/sub-002_sample-002_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:57,553 [    INFO] [118/125] sub-008/micr/sub-008_sample-008_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:57,619 [    INFO] [119/125] sub-008/micr/sub-008_sample-008_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,691 [    INFO] [120/125] sub-008/micr/sub-008_sample-008_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,756 [    INFO] [121/125] sub-008/micr/sub-008_sample-008_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:57,823 [    INFO] [122/125] sub-018/micr/sub-018_sample-018_chunk-02_CONF.ome.tif: 17 issues
+2026-12-17 13:51:57,891 [    INFO] [123/125] sub-018/micr/sub-018_sample-018_chunk-01_CONF.json: 1 issue
+2026-12-17 13:51:57,958 [    INFO] [124/125] sub-018/micr/sub-018_sample-018_chunk-02_CONF.json: 1 issue
+2026-12-17 13:51:58,025 [    INFO] [125/125] sub-018/micr/sub-018_sample-018_chunk-01_CONF.ome.tif: 17 issues
+2026-12-17 13:51:58,045 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1204
+By severity:
+  ERROR: 185
+  HINT: 894
+  INFO: 125
+By validator:
+  bids-validator-deno: 1078
+  dandi: 126
+By standard:
+  BIDS: 1078
+  DANDI-LAYOUT: 126
+2026-12-17 13:51:58,046 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.51.46Z-3860.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-17 13:51:58,831 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.51.58Z-9373.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002012/002012/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002012/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-17T13:52:01+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 002012 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002012 --output ./derivatives bash './code/run.sh' '.' '002012' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002012/draft/dandiset.yaml?versionId=Cb0fMAoUgZypmbVz2WZDYT9HjTGO5iw9'
+Log files location: ./logs/duct_
+Wall Clock Time: 20.840 sec
+Memory Peak Usage (RSS): 523.4 MB
+Memory Average Usage (RSS): 247.1 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 160.6 GB
+Memory Peak Percentage: 2.90%
+Memory Average Percentage: 1.20%
+CPU Peak Usage: 377.10%
+Average CPU Usage: 74.37%
+
